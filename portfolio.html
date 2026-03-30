@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yaqubboy | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 8%;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* Hero */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 8%;
+flex-wrap:wrap;
+}
+
+.hero-text h1{
+font-size:45px;
+}
+
+.hero-text span{
+color:#38bdf8;
+}
+
+.hero-text p{
+margin:20px 0;
+color:#cbd5f5;
+}
+
+.btn{
+padding:10px 20px;
+background:#38bdf8;
+border:none;
+border-radius:6px;
+color:black;
+font-weight:bold;
+cursor:pointer;
+}
+
+.hero img{
+width:230px;
+border-radius:50%;
+border:6px solid #38bdf8;
+}
+
+/* Sections */
+
+section{
+padding:70px 8%;
+}
+
+.title{
+font-size:32px;
+margin-bottom:25px;
+color:#38bdf8;
+}
+
+/* Skills */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+text-align:center;
+transition:0.3s;
+}
+
+.skill:hover{
+transform:scale(1.05);
+background:#38bdf8;
+color:black;
+}
+
+/* Projects */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.project{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-5px);
+}
+
+/* Contact */
+
+.contact{
+background:#020617;
+padding:30px;
+border-radius:10px;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Yaqubboy</h2>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<div class="hero">
+
+<div class="hero-text">
+<h1>Salom, men <span>Yaqubboy</span></h1>
+<p>Men web dasturlashni o‘rganayotgan yosh dasturchiman.  
+HTML va CSS orqali chiroyli saytlar yaratishga qiziqaman.</p>
+
+<button class="btn">Portfolio</button>
+</div>
+
+<img src="rasm.jpg" alt="profil">
+
+</div>
+
+<section id="about">
+
+<h2 class="title">Men haqimda</h2>
+
+<p>
+Men Yaqubboy. Web dasturlashni o‘rganayapman va kelajakda
+professional web developer bo‘lishni xohlayman.
+Men yangi texnologiyalarni o‘rganishni yaxshi ko‘raman.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Mening skilllarim</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Loyihalarim</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Portfolio sayt</h3>
+<p>Shaxsiy portfolio sahifam.</p>
+</div>
+
+<div class="project">
+<h3>Landing Page</h3>
+<p>Biznes uchun oddiy landing sahifa.</p>
+</div>
+
+<div class="project">
+<h3>Web sahifa</h3>
+<p>HTML va CSS orqali yaratilgan sayt.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Bog'lanish</h2>
+
+<div class="contact">
+<p>📩 Email: sobirovyaqubboy008@gmail.com</p>
+<p>💬 Telegram: @Yaqubboy08</p>
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Yaqubboy Portfolio</p>
+
+</footer>
+
+</body>
+</html>
